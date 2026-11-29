@@ -1,0 +1,10 @@
+# Wokwi Library List
+# See https://docs.wokwi.com/guides/libraries
+
+DHT sensor library for ESPx
+DHT22
+BlynkESP32_BT_WF
+WiFi
+ESP32Servo
+OneWire
+DallasTemperature
