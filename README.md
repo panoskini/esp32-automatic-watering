@@ -21,7 +21,7 @@ Developed as my degree thesis at the Democritus University of Thrace and simulat
 The ESP32 reads its sensors every 2 seconds and decides what to do:
 
 | Condition | Action |
-|---|---|---|
+|---|---|
 | Humidity below 15% | Emergency watering starts (fail-safe) |
 | Light is low **and** humidity is 25% or less | Watering starts |
 | Humidity reaches 40% | Watering stops |
