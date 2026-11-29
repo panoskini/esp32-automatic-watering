@@ -6,7 +6,7 @@ Developed as my degree thesis at the Democritus University of Thrace and simulat
 
 ▶ **Run the simulation:** (https://wokwi.com/projects/440595514488173569)
 
-![Circuit diagram]
+[Circuit diagram]
 <img width="1236" height="1088" alt="Screenshot 2026-11-29 174659" src="https://github.com/user-attachments/assets/897f7e80-51b5-4b09-82ee-837795fdcfc2" />
 
 ## Features
