@@ -1,7 +1,7 @@
 // BLYNK CONFIGURATION
-#define BLYNK_TEMPLATE_ID "TMPL4aHHr8JVb"
-#define BLYNK_TEMPLATE_NAME "DHT ESP"
-#define BLYNK_AUTH_TOKEN "X_l1KXiDcL4T4m3rzWkw0n0S1P8MkSV6"
+#define BLYNK_TEMPLATE_ID "YOUR_BLYNK_ID"
+#define BLYNK_TEMPLATE_NAME "YOUR_BLYNK_TEMPATE_NAME"
+#define BLYNK_AUTH_TOKEN "YOUR_BLYNK_AUTH_TOKEN"
 
 // PIN CONFIGURATION
 #define DHT_PIN 16
@@ -135,7 +135,7 @@ void loop() {
   sensors.requestTemperatures();
   float Temp = sensors.getTempCByIndex(0);
 
-  // Read air humidity from the DHT22 sensor.
+  // Read humidity from the DHT22 sensor.
   TempAndHumidity data = dhtSensor.getTempAndHumidity();
   float Humidity = data.humidity;
 
